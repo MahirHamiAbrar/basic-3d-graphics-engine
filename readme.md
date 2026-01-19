@@ -17,5 +17,5 @@ This 3D graphics engine is capable of rendering any complex 3D object given it's
 A demo gif of what a rotating cube looks like with this engine:
 <div style="width: 400px;">
 
-![basic-3d-engine.gif](images/basic-3d-engine.gif)
+![basic-3d-web-engine.gif](images/basic-3d-web-engine.gif)
 </div>
